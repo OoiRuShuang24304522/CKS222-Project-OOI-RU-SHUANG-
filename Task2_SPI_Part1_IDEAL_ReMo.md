@@ -802,16 +802,6 @@ The candidate Improvement Packages are subsequently transferred to Task 3 for re
 
 ---
 
-## References
-
-1. McFeeley, B. (1996). *IDEAL: A user's guide for software process improvement* (CMU/SEI-96-HB-001). Software Engineering Institute, Carnegie Mellon University.
-
-2. Universiti Sains Malaysia. (2026). *CKS222 Software Process and Life Cycle: Software Process Improvement, Part 1 and Part 2* [Course lecture materials].
-
-3. Universiti Sains Malaysia. (2026). *CKS222 Software Process and Life Cycle: Group project assignment brief*.
-
-4. CKS222 Project Team. (2026). [Task 1: Software Process Assessment](./Task1_Process_Assessment.md).
-
 5. CKS222 Project Team. (2026). [Task 3: Software Process Improvement — Part 2](./Task3_SPI_Part2_Views_Roadmap.md).
 
 6. CKS222 Project Team. (2026). [Task 4: Software and Software Process Measurement](./Task4_Measurement_GQM_EVM.md).
