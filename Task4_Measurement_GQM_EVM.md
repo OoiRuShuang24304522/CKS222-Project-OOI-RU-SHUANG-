@@ -48,4 +48,72 @@ To monitor schedule and cost performance across the **GrabCampus (Grab Malaysia 
 - **Planned Burn-Up:** `10 → 20 → 30 → 40 → 50 SP`
 - **Actual Earned Burn-Up:** `8 → 18 → 29 → 40 → 50 SP`
 
-*(Note: Plot the Burn-Up chart in Excel/Google Sheets using the three series above and insert the image into the final PDF report under Section 5.2.)*
+---
+
+## 4.3 Matric-Numbered Sizing Algorithm (Defect Threshold, Sprint Velocity & Flow Baseline)
+
+To establish a unique, team-specific baseline free from generic template values (Anti-AI Defense), this section executes a deterministic **Matric-Numbered Sizing Algorithm** using all five team members' USM matric numbers from Assignment 1, integrated directly with the **Week 12 Software Measurement formulas** (Defect Density, Defect Removal Efficiency, Sprint Velocity, and Little's Law).
+
+### 1. Input Team Matric Numbers
+| Member | Matric No. | Last Two Digits (`Mᵢ`) | Last Single Digit (`Dᵢ`) |
+| :--- | :---: | :---: | :---: |
+| Ooi Ru Shuang (Leader) | `24304522` | `22` | `2` |
+| Ku Yun Shuang | `24304022` | `22` | `2` |
+| Lim Bing Yi | `24304515` | `15` | `5` |
+| Chiam Zhi Huai | `24303835` | `35` | `5` |
+| Cheah Jinn Honn | `24303397` | `97` | `7` |
+
+- **Sum of Last Two Digits (`S₂`):** `22 + 22 + 15 + 35 + 97 = 191`
+- **Sum of Last Single Digits (`S₁`):** `2 + 2 + 5 + 5 + 7 = 21`
+- **Mean of Last Two Digits (`M̄`):** `191 ÷ 5 = 38.2`[cite: 3]
+
+---
+
+### 2. Sprint Velocity Calculation (`V_target`)
+Using the normalized single-digit sum (`S₁`) anchored to a 2-week (10-working-day) Scrum sprint for a 5-member team:
+
+$$\text{Target Sprint Velocity } (V_{\text{target}}) = \left\lfloor \frac{S_1}{2} \right\rfloor = \left\lfloor \frac{21}{2} \right\rfloor = \mathbf{10\text{ Story Points / Sprint}}$$
+
+- **Consistency Check with Section 4.2 (Agile EVM):**
+  - Across **5 Sprints**, total planned scope = `5 × 10 SP = 50 SP` (exact alignment with the 4.2 EVM baseline).
+  - **Acceptable Stability Band (±10%):** `9 SP` to `11 SP` per sprint.
+
+---
+
+### 3. Flow Baseline via Little's Law (Week 12)
+Applying **Little's Law** (`Cycle Time = WIP ÷ Throughput`) to keep sprint flow predictable:
+
+- **Throughput (`λ`):** `10 SP ÷ 10 working days = 1.0 SP / day`
+- **Target WIP Cap:** Derived from team size (`5 developers`, capped at `WIP = 3` concurrent stories to prevent multitasking waste)
+- **Expected Average Cycle Time (`W`):**
+  $$\text{Cycle Time} = \frac{\text{WIP}}{\text{Throughput}} = \frac{3\text{ SP}}{1.0\text{ SP/day}} = \mathbf{3.0\text{ working days / story}}$$
+
+---
+
+### 4. Defect Threshold Calculation (`DT`)
+Connecting our matric-seeded baseline to **Week 12 Defect Mathematics** (`Defect Density = Total Defects ÷ Software Size` and `DRE = D_pre ÷ (D_pre + D_post) × 100%`):
+
+1. **Baseline Defect Density Ceiling (`DD_max`):**
+   $$\text{DD}_{\max} = \frac{\bar{M}}{100} = \frac{38.2}{100} \approx \mathbf{0.38\text{ defects / Story Point}}$$
+   *(Stricter than the general 0.5 defects/SP threshold, reflecting zero-tolerance financial reliability for GrabPay.)*
+
+2. **Sprint Defect Threshold (`DT_sprint`):**
+   $$\text{DT}_{\text{sprint}} = V_{\text{target}} \times \text{DD}_{\max} = 10 \times 0.382 = 3.82 \approx \mathbf{4\text{ defects / Sprint (max)}}$$
+
+3. **Release Defect Threshold (`DT_release` across 50 SP):**
+   $$\text{DT}_{\text{release}} = 50 \times 0.382 = 19.1 \approx \mathbf{19\text{ total defects pre-release}}$$
+   - With a **target DRE ≥ 90%**, maximum allowable **post-release escaped defects (`D_post`)** is:
+     $$D_{\text{post}} \le 19 \times (1 - 0.90) = 1.9 \approx \mathbf{1\text{ minor defect (0 critical payment/double-booking defects)}}$$
+
+---
+
+### 5. Summary of Matric-Derived Control Baselines
+| Measurement Output | Derived Value | Operational Control Rule |
+| :--- | :---: | :--- |
+| **Target Sprint Velocity (`V_target`)** | **10 SP / sprint** | Re-plan scope if velocity drops below `9 SP` for 2 consecutive sprints. |
+| **Target Cycle Time (Little's Law)** | **3.0 days / story** | Cap active `WIP` at 3 SP; investigate bottlenecks if cycle time exceeds 4 days. |
+| **Defect Density Ceiling (`DD_max`)** | **0.38 defects / SP** | Triggers root-cause review if exceeded during QA/CI testing. |
+| **Sprint Defect Threshold (`DT_sprint`)** | **≤ 4 defects / sprint** | Blocks sprint release sign-off if > 4 unresolved defects remain. |
+| **Release Defect Threshold (`DT_release`)** | **≤ 19 pre-release / ≤ 1 post-release** | Aligns with G1 target (`DRE ≥ 90%`) and 0.00% double-booking rate. |
+
+
