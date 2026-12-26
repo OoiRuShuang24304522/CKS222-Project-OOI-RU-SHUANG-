@@ -22,3 +22,30 @@ Building on our Assignment 1 benchmark of **Grab Malaysia** (applied to the expa
 - **Goal 2 (G2):** Agile Delivery Predictability & CI/CD Speed
   - **Q2.1:** Sprint commitment predictability → **M5 (Sprint Velocity Stability)**
   - **Q2.2:** Automated quality gate speed → **M6 (Mean CI/CD Feedback Lead Time)**
+
+---
+
+## 4.2 Agile Earned Value Management (Agile EVM) Tracking
+
+To monitor schedule and cost performance across the **GrabCampus (Grab Malaysia benchmark)** release, we model a **5-Sprint (10-Week)** delivery plan covering the core booking engine, 3-minute Redis slot locking, GrabPay checkout, and automated CI/CD quality gates.
+
+- **Budget at Completion (BAC):** RM 50,000 (RM 10,000 planned budget per 2-week sprint)
+- **Total Planned Story Points (TSP):** 50 Story Points (10 SP planned per sprint)
+- **Value per Story Point:** `RM 50,000 ÷ 50 SP = RM 1,000 / SP`
+
+### Sprint-by-Sprint Agile EVM Table
+
+| Sprint | Planned SP (Cum.) | Completed SP (Cum.) | Planned Value (PV) | Earned Value (EV) | Actual Cost (AC) | Schedule Variance (`SV = EV − PV`) | Cost Variance (`CV = EV − AC`) | Schedule Status |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Sprint 1** (Wk 1–2) | 10 | 8 | RM 10,000 | RM 8,000 | RM 9,500 | **−RM 2,000** | −RM 1,500 | Behind schedule (setup & Redis lock spikes) |
+| **Sprint 2** (Wk 3–4) | 20 | 18 | RM 20,000 | RM 18,000 | RM 19,500 | **−RM 2,000** | −RM 1,500 | Behind schedule (GrabPay sandbox integration) |
+| **Sprint 3** (Wk 5–6) | 30 | 29 | RM 30,000 | RM 29,000 | RM 29,000 | **−RM 1,000** | RM 0 | Recovering (CI/CD automation reduces rework) |
+| **Sprint 4** (Wk 7–8) | 40 | 40 | RM 40,000 | RM 40,000 | RM 39,500 | **RM 0** | +RM 500 | On schedule |
+| **Sprint 5** (Wk 9–10) | 50 | 50 | RM 50,000 | RM 50,000 | RM 49,000 | **RM 0** | +RM 1,000 | Completed on time & under budget |
+
+### Burn-Up Chart Data (Cumulative Story Points)
+- **Scope Baseline (Total Scope):** 50 SP flat across Sprints 1–5
+- **Planned Burn-Up:** `10 → 20 → 30 → 40 → 50 SP`
+- **Actual Earned Burn-Up:** `8 → 18 → 29 → 40 → 50 SP`
+
+*(Note: Plot the Burn-Up chart in Excel/Google Sheets using the three series above and insert the image into the final PDF report under Section 5.2.)*
