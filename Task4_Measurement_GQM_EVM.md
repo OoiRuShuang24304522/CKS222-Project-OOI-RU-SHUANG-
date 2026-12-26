@@ -1,4 +1,4 @@
-<img width="600" height="371" alt="GrabCampus Agile EVM Burn-Up Chart (Cumulative Story Points)" src="https://github.com/user-attachments/assets/b2b5e36b-2bd3-42ac-ac43-a2b55570c15d" />
+
 # Task 4: Software and Software Process Measurement
 
 ## 4.1 Goal-Question-Metric (GQM) Framework
