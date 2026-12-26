@@ -1,3 +1,4 @@
+<img width="600" height="371" alt="GrabCampus Agile EVM Burn-Up Chart (Cumulative Story Points)" src="https://github.com/user-attachments/assets/b2b5e36b-2bd3-42ac-ac43-a2b55570c15d" />
 # Task 4: Software and Software Process Measurement
 
 ## 4.1 Goal-Question-Metric (GQM) Framework
@@ -47,6 +48,8 @@ To monitor schedule and cost performance across the **GrabCampus (Grab Malaysia 
 - **Scope Baseline (Total Scope):** 50 SP flat across Sprints 1–5
 - **Planned Burn-Up:** `10 → 20 → 30 → 40 → 50 SP`
 - **Actual Earned Burn-Up:** `8 → 18 → 29 → 40 → 50 SP`
+- <img width="600" height="371" alt="GrabCampus Agile EVM Burn-Up Chart (Cumulative Story Points)" src="https://github.com/user-attachments/assets/840a6526-a81d-42ff-8166-96e6d93c9a4f" />
+
 
 ---
 
