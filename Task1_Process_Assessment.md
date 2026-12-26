@@ -21,10 +21,10 @@ The table below maps Grab Malaysia's core booking and payment engineering practi
 ## 1.3 Gap Analysis (Bottlenecks, Risks & Maturity Shortfalls)
 Even though Grab Malaysia's core production engines operate at Level 4/5, benchmarking our expanded USM-to-GrabCampus Booking & Payment workflow against real-world operational constraints reveals four critical process gaps that require formal Software Process Improvement (SPI) in Task 2 and Task 3:
 
-1. **Gap 1: Cross-Microservice Contract Drift & Integration Waiting** *(Design & Planning Bottleneck)*
-   - **Current State vs. Target:** While individual microservices have strong CI gates, rapid 2-week sprint iterations across >250 distributed services still create dependency bottlenecks. Frontend checkout teams and QA engineers frequently experience "waiting waste" when backend booking APIs or GrabPay response contracts are updated mid-sprint.
-   - **Risk:** Without synchronized API contract locking prior to parallel coding, mock responses diverge from staging reality, causing late integration failures during slot-lock handoffs.
+1. **Gap 1: Insufficient Quantitative Monitoring of Costs, Schedules, and Defect Thresholds** *(Measurement & Governance Bottleneck)*
+   - **Current State vs. Target:** Although core engineering workflows track service latency and runtime SLAs, project-level metrics across sprints lack unified quantitative baselines for cost variance, schedule adherence, and pre-release defect density thresholds.
+   - **Risk:** Without defined statistical control limits and Earned Value / defect-rate tracking, management cannot detect creeping budget overruns, sprint slippage, or rising rework costs early enough to trigger corrective action.
 
-2. **Gap 2: Manual Governance Overhead vs. Agile Velocity** *(Process Tailoring Shortfall)*
-   - **Current State vs. Target:** Enforcing heavy V-Model verification gates and manual Senior Peer Reviewer sign-offs on every pull request protects financial safety, but creates a throughput bottleneck for low-risk UI or promotional updates.
-   - **Risk:** Treating low-risk UI changes with the same heavy compliance gate as core payment logic slows down time-to-market, risking "extra processing" waste and developer friction.
+2. **Gap 2: Frontend and QA Dependency on Backend Slot-Lock API Availability** *(Design & Integration Bottleneck)*
+   - **Current State vs. Target:** During rapid 2-week sprints, frontend checkout teams and QA engineers frequently experience "waiting waste" while waiting for backend booking and 180-second Redis TTL slot-lock APIs to be completed, stabilized, or updated in staging environments.
+   - **Risk:** Without early API contract locking and reliable mock/stub services prior to parallel development, integration testing is delayed until late in the sprint, increasing the likelihood of handoff defects during slot-lock transitions (`Available → Locked → Booked`).
