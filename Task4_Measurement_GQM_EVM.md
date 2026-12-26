@@ -97,8 +97,7 @@ Connecting our matric-seeded baseline to **Week 12 Defect Mathematics** (`Defect
    $$\text{DD}_{\max} = \frac{\bar{M}}{100} = \frac{38.2}{100} \approx \mathbf{0.38\text{ defects / Story Point}}$$
    *(Stricter than the general 0.5 defects/SP threshold, reflecting zero-tolerance financial reliability for GrabPay.)*
 
-2. **Sprint Defect Threshold (`DT_sprint`):**
-   $$\text{DT}_{\text{sprint}} = V_{\text{target}} \times \text{DD}_{\max} = 10 \times 0.382 = 3.82 \approx \mathbf{4\text{ defects / Sprint (max)}}$$
+2. **Sprint Defect Threshold (`DT_sprint`):** $\text{DT}_{\text{sprint}} = V_{\text{target}} \times \text{DD}_{\max} = 10 \times 0.382 = 3.82 \approx \mathbf{4\text{ defects / Sprint (max)}}$
 
 3. **Release Defect Threshold (`DT_release` across 50 SP):**
    $$\text{DT}_{\text{release}} = 50 \times 0.382 = 19.1 \approx \mathbf{19\text{ total defects pre-release}}$$
