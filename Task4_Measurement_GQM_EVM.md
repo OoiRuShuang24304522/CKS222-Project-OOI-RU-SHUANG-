@@ -68,7 +68,7 @@ To establish a unique, team-specific baseline free from generic template values 
 
 - **Sum of Last Two Digits (`S₂`):** `22 + 22 + 15 + 35 + 97 = 191`
 - **Sum of Last Single Digits (`S₁`):** `2 + 2 + 5 + 5 + 7 = 21`
-- **Mean of Last Two Digits (`M̄`):** `191 ÷ 5 = 38.2`[cite: 3]
+- **Mean of Last Two Digits (`M̄`):** `191 ÷ 5 = 38.2`
 
 ---
 
