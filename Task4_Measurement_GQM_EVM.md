@@ -88,24 +88,18 @@ Applying **Little's Law** (`Cycle Time = WIP ÷ Throughput`) to keep sprint flow
 
 - **Throughput (`λ`):** `10 SP ÷ 10 working days = 1.0 SP / day`
 - **Target WIP Cap:** Derived from team size (`5 developers`, capped at `WIP = 3` concurrent stories to prevent multitasking waste)
-- **Expected Average Cycle Time (`W`):**
-  $$\text{Cycle Time} = \frac{\text{WIP}}{\text{Throughput}} = \frac{3\text{ SP}}{1.0\text{ SP/day}} = \mathbf{3.0\text{ working days / story}}$$
+- **Expected Average Cycle Time (`W`):** `Cycle Time = WIP ÷ Throughput = 3 ÷ 1.0 = 3.0 working days / story`
 
 ---
 
 ### 4. Defect Threshold Calculation (`DT`)
-Connecting our matric-seeded baseline to **Week 12 Defect Mathematics** (`Defect Density = Total Defects ÷ Software Size` and `DRE = D_pre ÷ (D_pre + D_post) × 100%`):
+Connecting our matric-seeded baseline (`M̄ = 38.2`) to the **Week 12 Defect Mathematics** (`Defect Density = Total Defects ÷ Software Size` and `DRE = D_pre ÷ (D_pre + D_post) × 100%`):
 
-1. **Baseline Defect Density Ceiling (`DD_max`):**
-   $$\text{DD}_{\max} = \frac{\bar{M}}{100} = \frac{38.2}{100} \approx \mathbf{0.38\text{ defects / Story Point}}$$
-   *(Stricter than the general 0.5 defects/SP threshold, reflecting zero-tolerance financial reliability for GrabPay.)*
-
-2. **Sprint Defect Threshold (`DT_sprint`):** `DT_sprint = V_target × DD_max = 10 × 0.382 = 3.82 ≈ 4 defects / Sprint (max)`
-
-3. **Release Defect Threshold (`DT_release` across 50 SP):**
-   $$\text{DT}_{\text{release}} = 50 \times 0.382 = 19.1 \approx \mathbf{19\text{ total defects pre-release}}$$
-   - With a **target DRE ≥ 90%**, maximum allowable **post-release escaped defects (`D_post`)** is:
-     $$D_{\text{post}} \le 19 \times (1 - 0.90) = 1.9 \approx \mathbf{1\text{ minor defect (0 critical payment/double-booking defects)}}$$
+1. **Baseline Defect Density Ceiling (`DD_max`):** `DD_max = M̄ ÷ 100 = 38.2 ÷ 100 = 0.382 ≈ 0.38 defects / SP`
+2. **Sprint Defect Threshold (`DT_sprint` for 10 SP/sprint):** `DT_sprint = 10 × 0.382 = 3.82 ≈ 4 defects / Sprint (max)`
+3. **Release Defect Threshold (`DT_release` across 50 SP):** `DT_release = 50 × 0.382 = 19.1 ≈ 19 pre-release defects (D_pre)`
+   - **Maximum Post-Release Escaped Defects (`D_post`) at target `DRE = 90%` (`0.90`):**
+     `0.90 = 19 ÷ (19 + D_post)` → `D_post = (19 × (1 − 0.90)) ÷ 0.90 = 1.9 ÷ 0.90 = 2.11 ≈ 2 minor defects max (0 critical payment/double-booking defects)`
 
 ---
 
