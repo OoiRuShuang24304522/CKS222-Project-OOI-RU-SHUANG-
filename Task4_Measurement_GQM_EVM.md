@@ -49,7 +49,7 @@ To monitor schedule and cost performance across the **GrabCampus (Grab Malaysia 
 - **Planned Burn-Up:** `10 → 20 → 30 → 40 → 50 SP`
 - **Actual Earned Burn-Up:** `8 → 18 → 29 → 40 → 50 SP`
   
- <img width="600" height="371" alt="GrabCampus Agile EVM Burn-Up Chart (Cumulative Story Points)" src="https://github.com/user-attachments/assets/840a6526-a81d-42ff-8166-96e6d93c9a4f" />
+<img width="600" height="371" alt="GrabCampus Agile EVM Burn-Up Chart (Cumulative Story Points)" src="https://github.com/user-attachments/assets/840a6526-a81d-42ff-8166-96e6d93c9a4f" />
 
 ---
 
@@ -100,8 +100,6 @@ Connecting our matric-seeded baseline (`M̄ = 38.2`) to the **Week 12 Defect Mat
 3. **Release Defect Threshold (`DT_release` across 50 SP):** `DT_release = 50 × 0.382 = 19.1 ≈ 19 pre-release defects (D_pre)`
    - **Maximum Post-Release Escaped Defects (`D_post`) at target `DRE = 90%` (`0.90`):**
      `0.90 = 19 ÷ (19 + D_post)` → `D_post = (19 × (1 − 0.90)) ÷ 0.90 = 1.9 ÷ 0.90 = 2.11 ≈ 2 minor defects max (0 critical payment/double-booking defects)`
-
----
 
 ### 5. Summary of Matric-Derived Control Baselines
 | Measurement Output | Derived Value | Operational Control Rule |
