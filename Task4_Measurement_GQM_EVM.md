@@ -110,6 +110,6 @@ Connecting our matric-seeded baseline (`M̄ = 38.2`) to the **Week 12 Defect Mat
 | **Target Cycle Time (Little's Law)** | **3.0 days / story** | Cap active `WIP` at 3 SP; investigate bottlenecks if cycle time exceeds 4 days. |
 | **Defect Density Ceiling (`DD_max`)** | **0.38 defects / SP** | Triggers root-cause review if exceeded during QA/CI testing. |
 | **Sprint Defect Threshold (`DT_sprint`)** | **≤ 4 defects / sprint** | Blocks sprint release sign-off if > 4 unresolved defects remain. |
-| **Release Defect Threshold (`DT_release`)** | **≤ 19 pre-release / ≤ 1 post-release** | Aligns with G1 target (`DRE ≥ 90%`) and 0.00% double-booking rate. |
+| **Release Defect Threshold (`DT_release`)** | **≤ 19 pre-release / ≤ 2 post-release** | Aligns with G1 target (`DRE ≥ 90%`) and 0.00% double-booking rate. |
 
 
