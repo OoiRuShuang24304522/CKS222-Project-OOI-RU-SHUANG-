@@ -51,6 +51,8 @@ To monitor schedule and cost performance across the **GrabCampus (Grab Malaysia 
   
 <img width="600" height="371" alt="GrabCampus Agile EVM Burn-Up Chart (Cumulative Story Points)" src="https://github.com/user-attachments/assets/840a6526-a81d-42ff-8166-96e6d93c9a4f" />
 
+*Interpretation:* Early sprints experienced negative schedule variance (`SV = −RM 2,000`) and cost overrun (`CV = −RM 1,500`) due to initial Redis TTL slot-locking and GrabPay sandbox integration complexity. Starting in Sprint 3, automated CI/CD contract checks reduced rework (`SV = −RM 1,000`, `CV = RM 0`). By Sprint 4, the team recovered to the planned baseline (`SV = RM 0`), completing Sprint 5 on schedule (`50 SP`) and RM 1,000 under budget (`AC = RM 49,000`).
+
 ---
 
 ## 4.3 Matric-Numbered Sizing Algorithm (Defect Threshold, Sprint Velocity & Flow Baseline)
